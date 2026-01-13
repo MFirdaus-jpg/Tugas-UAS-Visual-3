@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>mainwindow</class>
+ <widget class="QMainWindow" name="mainwindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>310</width>
+    <height>287</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>mainwindow</string>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>310</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu">
+    <property name="title">
+     <string>Menu</string>
+    </property>
+    <addaction name="actionPetugas"/>
+    <addaction name="actionPengguna"/>
+    <addaction name="actionPengaduan"/>
+    <addaction name="actionTanggapan"/>
+   </widget>
+   <addaction name="menuMenu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionPetugas">
+   <property name="text">
+    <string>Petugas</string>
+   </property>
+  </action>
+  <action name="actionPengguna">
+   <property name="text">
+    <string>Pengguna</string>
+   </property>
+  </action>
+  <action name="actionPengaduan">
+   <property name="text">
+    <string>Pengaduan</string>
+   </property>
+  </action>
+  <action name="actionTanggapan">
+   <property name="text">
+    <string>Tanggapan</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

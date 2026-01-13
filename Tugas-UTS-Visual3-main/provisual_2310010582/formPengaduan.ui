@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>736</width>
+    <height>385</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QWidget" name="formLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>10</y>
+     <width>351</width>
+     <height>192</height>
+    </rect>
+   </property>
+   <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="iDPengaduanLabel">
+      <property name="text">
+       <string>ID Pengaduan</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="editIdPengaduan"/>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="iDPenggunaLabel">
+      <property name="text">
+       <string>ID Pengguna</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QComboBox" name="comboPengguna"/>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="tglPengaduanLabel">
+      <property name="text">
+       <string>Tgl Pengaduan</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="editTglPengaduan"/>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="jobsiteLabel">
+      <property name="text">
+       <string>Jobsite</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QLineEdit" name="editJobsite"/>
+    </item>
+    <item row="4" column="0">
+     <widget class="QLabel" name="namaAlatLabel">
+      <property name="text">
+       <string>Nama Alat</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="1">
+     <widget class="QLineEdit" name="editNamaAlat"/>
+    </item>
+    <item row="5" column="0">
+     <widget class="QLabel" name="isiLaporanLabel">
+      <property name="text">
+       <string>Isi Laporan</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="1">
+     <widget class="QLineEdit" name="editIsiLaporan"/>
+    </item>
+    <item row="6" column="0">
+     <widget class="QLabel" name="kodePengaduanLabel">
+      <property name="text">
+       <string>Kode Pengaduan</string>
+      </property>
+     </widget>
+    </item>
+    <item row="6" column="1">
+     <widget class="QLineEdit" name="editKodePengaduan"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QPushButton" name="btnSimpan">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>210</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Simpan</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnUbah">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>210</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Ubah</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnHapus">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>210</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Hapus</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tabelPengaduan">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>240</y>
+     <width>721</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>ID Pengaduan</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>ID Pengguna</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Tgl Pengaduan</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Jobsite</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Nama Alat</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Isi Laporan</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Kode Pengaduan</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QPushButton" name="btnPrint">
+   <property name="geometry">
+    <rect>
+     <x>490</x>
+     <y>210</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Print</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
